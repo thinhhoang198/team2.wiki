@@ -14,10 +14,13 @@
 
 ##### Genre:
 - e.g. (Puzzle, RPG, FPS, etc.)
-
+***
 #### Target Platform:
 - To be confirmed 
+***
 #### Audio Style:
 - To be confirmed 
+***
 #### Visual Style:
 - To be confirmed 
+***
