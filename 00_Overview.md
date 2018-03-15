@@ -4,16 +4,17 @@
 
 ***
 
-#### <dt>Project Description:</dt>
+#### Project Description:
 
-##### <dt>Story:</dt>
-- <dd>Brief background about battleship - (e.g. fake war story - set the scene - start the battle)</dd>
-##### <dt>Style:</dt>
-- <dd>e.g. (Social, Casual, Hardcore, etc.)</dd>
+##### Story:
+- Brief background about battleship - (e.g. fake war story - set the scene - start the battle)
 
-##### <dt>Genre:</dt> 
-- <dd>e.g. (Puzzle, RPG, FPS, etc.)</dd>
+##### Style:
+- e.g. (Social, Casual, Hardcore, etc.)
 
-#### <dt>Target Platform:</dt>
-#### <dt>Audio Style:</dt>
-#### <dt>Visual Style:</dt>
+##### Genre:
+- e.g. (Puzzle, RPG, FPS, etc.)
+
+####Target Platform:
+####Audio Style:
+####Visual Style:
