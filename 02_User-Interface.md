@@ -9,6 +9,7 @@
 _ A background picture and music.
 
 ## Play
-- Options in Main Menu are removed and transitioned to "Play" screen.
+- Options in Main Menu are removed and transitioned to "Play" screen when players select "Play".
 - The players are given the choice "vs. CPU" or "vs. Players" or "back", with "back" being smaller than the other two
 - The layout remains the same as "Main Menu" screen.
+
