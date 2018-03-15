@@ -1,10 +1,12 @@
-<h1>Overview of the gameplay.</h1>
-<hr/>
-<h3>{ A very short description of the story, target platform, visual style and audio style }</h3>
+# Overview of the gameplay.
 
-<ol>
-  <li><emphasis>Story:</li></emphasis
+A very short description of the story, target platform, visual style and audio style
 
+###### Story:
 
+Style: e.g. (Social, Casual, Hardcore, etc.)
+Genre: e.g. (Puzzle, RPG, FPS, etc.)
 
-</ol>
+###### Target Platform:
+###### Audio Style:
+###### Visual Style:
