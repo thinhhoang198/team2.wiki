@@ -1,4 +1,4 @@
-# Welcome to the Team 2 Wiki! # 
+# BATTLESHIP (TEAM 2) # 
 
 Team members:
 
