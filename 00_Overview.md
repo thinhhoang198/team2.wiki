@@ -1,11 +1,13 @@
 # Overview of the gameplay.
-
+***
 ###### {A very short description of the story, target platform, visual style and audio style}
 
 #### Project Description:
 
-##### Story:
+***
 
+##### Story:
+- Brief background about battleship - (e.g. fake war story - set the scene - start the battle) 
 ##### Style: 
 - e.g. (Social, Casual, Hardcore, etc.)
 
