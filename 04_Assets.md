@@ -7,17 +7,17 @@
 Graphically, there should be many pictures required to represent to each object of the game (the objects could be the ships, the battleship's board, the fire sprites, etc.). There needs to be proper backgrounds for the main screen, as well as relevant textures and colourings to make sure the view is clear enough to avoid troubles for user while playing the game. 
 
 The picture folders may contain:
-Ship size 1 (.png)
-Ship size 2 (.png)
-Ship size 3 (.png)
-Ship size 4 (.png)
-Ship size 5 (.png)
-Main menu display (.png)
-Battleship board (.png)
-Fire spirit (.png)
-Play button (.png)
-Options button (.png)
-Quit button (.png)
+- Ship size 1 (.png)
+- Ship size 2 (.png)
+- Ship size 3 (.png)
+- Ship size 4 (.png)
+- Ship size 5 (.png)
+- Main menu display (.png)
+- Battleship board (.png)
+- Fire spirit (.png)
+- Play button (.png)
+- Options button (.png)
+- Quit button (.png)
 
 //Not finished yet!!!
 
