@@ -1,11 +1,16 @@
 # Overview of the gameplay.
 
-A very short description of the story, target platform, visual style and audio style
+###### {A very short description of the story, target platform, visual style and audio style}
 
-#### Story:
+#### Project Description:
 
-#####Style: e.g. (Social, Casual, Hardcore, etc.)
-#####Genre: e.g. (Puzzle, RPG, FPS, etc.)
+##### Story:
+
+##### Style: 
+- e.g. (Social, Casual, Hardcore, etc.)
+
+##### Genre: 
+- e.g. (Puzzle, RPG, FPS, etc.)
 
 #### Target Platform:
 #### Audio Style:
