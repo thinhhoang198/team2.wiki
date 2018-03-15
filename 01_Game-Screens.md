@@ -5,4 +5,4 @@
   closing credits, etc.
 
 
-![](D:\skku\2018_1\DP\capture)
+https://swindp1.slack.com/files/U9HG01VQE/F9PH92XEC/image.png
