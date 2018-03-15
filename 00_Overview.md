@@ -15,6 +15,9 @@
 ##### Genre:
 - e.g. (Puzzle, RPG, FPS, etc.)
 
-####Target Platform:
-####Audio Style:
-####Visual Style:
+#### Target Platform:
+- To be confirmed 
+#### Audio Style:
+- To be confirmed 
+#### Visual Style:
+- To be confirmed 
