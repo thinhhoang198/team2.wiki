@@ -2,9 +2,9 @@
 ***
 ###### {A very short description of the story, target platform, visual style and audio style}
 
-#### Project Description:
-
 ***
+
+#### Project Description:
 
 ##### Story:
 - Brief background about battleship - (e.g. fake war story - set the scene - start the battle) 
