@@ -1,3 +1,4 @@
-# Overview of the gameplay.
+# Assets:
 
-- A very short description of the story, target platform, visual style and audio style. 
+- List (no need for graphics in this basic document) what assets, in this case images
+  and audio files are needed. 
