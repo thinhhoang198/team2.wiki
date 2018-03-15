@@ -2,11 +2,11 @@
 
 A very short description of the story, target platform, visual style and audio style
 
-###### Story:
+#### Story:
 
-Style: e.g. (Social, Casual, Hardcore, etc.)
-Genre: e.g. (Puzzle, RPG, FPS, etc.)
+#####Style: e.g. (Social, Casual, Hardcore, etc.)
+#####Genre: e.g. (Puzzle, RPG, FPS, etc.)
 
-###### Target Platform:
-###### Audio Style:
-###### Visual Style:
+#### Target Platform:
+#### Audio Style:
+#### Visual Style:
