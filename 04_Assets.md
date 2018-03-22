@@ -14,16 +14,23 @@ The picture folders may contain:
 - Ship size 5 (.png)
 - Main menu display (.png)
 - Battleship board (.png)
-- Fire spirit (.png)
+- Fire sprite (.png)
 - Play button (.png)
 - Options button (.png)
 - Quit button (.png)
+- Player ship HP (.png)
+- Game logo (.png)
+- 
+- etc.
 
-//Not finished yet!!!
+The audio (could be mp3, wave or any other audio format files) is needed to make the game more interesting. This included background music, sound effects to make user experiences a satisfying time while enjoying the game. The sound effect could be including shooting explosions, water splashes, etc.
 
-Ref:
-https://github.com/zingsta/Battleship/wiki/Assets
-https://graphicriver.net/item/battleship-war-game-assets/20209011
-
-
+The audio folder may contain:
+- Background music (.mp3)
+- Hit sound track (.mp3)
+- Win sound track (.mp3)
+- Lose sound track (.mp3)
+- Error sound track (.mp3)
+- Missile sound track (.mp3)
+- etc.
 
