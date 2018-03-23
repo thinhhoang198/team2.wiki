@@ -5,4 +5,4 @@
   closing credits, etc.
 
 
-https://swindp1.slack.com/files/U9HG01VQE/F9PH92XEC/image.png
+<a href="https://imgur.com/xIufwM7"><img src="https://i.imgur.com/xIufwM7.png" title="source: imgur.com" /></a>
