@@ -1,7 +1,7 @@
-Resources (a folder that has all the resources for the game.)
-•	highscore.txt (the file that has the high scores list of the game)</br>
-•	SwinGame.icns
-•	SwinGame.ico
+- Resources (a folder that has all the resources for the game.)
+* highscore.txt (the file that has the high scores list of the game)</br>
+* SwinGame.icns
+* SwinGame.ico
 - Animations
 •	splash.txt (the splash and explosion animation.)
 •	startup.txt (SwinGame’s splash screen animation.)
