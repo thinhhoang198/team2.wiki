@@ -1,5 +1,5 @@
 - Resources (a folder that has all the resources for the game.)
-* highscore.txt (the file that has the high scores list of the game)</br>
+> * 1. highscore.txt (the file that has the high scores list of the game)
 * SwinGame.icns
 * SwinGame.ico
 - Animations
