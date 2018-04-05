@@ -14,7 +14,7 @@ Coding standards are a set of rules that show you how to write your code consist
 There are many kinds of coding standard, none of them are wrong or bad, the important thing is to approach one standard and ensure that everyone is following and understanding one particular rule. For this project, the team will consider using the C# coding standard:
 
 1. Naming conventions
-- Use Camel Case (aka medical capitals) for variables and arguments.
+- Use Camel Case (aka medial capitals) for variables and arguments.
 - Use Upper Camel Case (aka Pascal Case) for class names. 
 
 2. Layout conventions
