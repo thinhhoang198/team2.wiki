@@ -1,11 +1,8 @@
 # List functional issues identified by each member
 
-- one
+- Occupying ships: Real coordinate is offset by 2 squares  
 - two
 - three
 
 ## List of TODO, BUG, FIX ME (FELIX)
-
-- one
-- two
-- three
+NONE HAS BEEN FOUND !!!!
