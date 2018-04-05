@@ -1,9 +1,9 @@
 ## Tooling
-***
+
 
 
 ## Standards
-***
+
 Coding standards are a set of rules that show you how to write your code consistently and make it easy to understand. Following a coding standard can serve the following purpose:
 - Develop reliable and efficient applications.
 - Increase readability of code
