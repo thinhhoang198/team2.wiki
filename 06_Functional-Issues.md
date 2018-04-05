@@ -1,8 +1,8 @@
 # List functional issues identified by each member
 
-- Occupying ships: Real coordinate is offset by 2 squares  
-- two
-- three
+- Occupying ships: Real coordinate is offset by 3 squares  
+- No "Back" button, have to press Esc to exit.  
+- 
 
-## List of TODO, BUG, FIX ME (FELIX)
+## List of TODO, BUG, FIXME
 NONE HAS BEEN FOUND !!!!
