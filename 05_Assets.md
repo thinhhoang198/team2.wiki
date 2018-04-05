@@ -106,13 +106,13 @@
 - run.sh (to run the program.)<br>
 
 - **lib** (a collection of precompiled routines that a program can use)
-- godly
+- godly<br>
 ** libSGSDK.dylib
-- mac
+- mac<br>
 libSGSDK.dylib <br>
-- sdl13
+- sdl13<br>
 libSGSDK.dylib <br>
-- win
+- win<br>
 ** jpeg.dll <br>
 ** libfreetype-6.dll <br>
 ** libogg-0.dll <br>
@@ -133,9 +133,9 @@ libSGSDK.dylib <br>
 ** smpeg.dll<br>
 ** swingame.rc<br>
 ** lib1.dll<br>
-- cygpath
-- SwinGame.dll
-- SwinGame.dll.mdb
+- cygpath<br>
+- SwinGame.dll<br>
+- SwinGame.dll.mdb<br>
 
 
 - **bin**
