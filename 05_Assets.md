@@ -54,7 +54,7 @@
 - Panels<br>
 ** FileDialog.txt (to load bitmaps for the panel.)
 
-- Sounds
+- Sounds <br>
 ** error.wav<br>
 ** hit.wav<br>
 ** horrordrone.mp3<br>
@@ -131,69 +131,11 @@
 ** SwinGame.dll<br>
 ** zlib1.dll<br>
 
+Debug includes all the following files copied from the project:
 - Resources (a folder that has all the resources for the game.)<br>
-** highscore.txt (the file that has the high scores list of the game)<br>
-** SwinGame.icns <br>
-** SwinGame.ico
-
 - Animations<br>
-** splash.txt (the splash and explosion animation.)<br>
-** startup.txt (SwinGame’s splash screen animation.)<br>
-
 - Bundles<br>
-** FileDialog.txt (to load the images for file and folders, font for text in dialog, sound effect played on error and the actual panel.)<br>
-** splash.txt (to load all of the resourced used by the splash screen.)
-
 - Fonts (has various types of font that will be used in the game.) <br>
-** arial.ttf <br>
-** cour.ttf <br>
-** ffaccess.ttf<br>
-** maven_pro_regular.ttf
-
 - Images (folder contains all images that will be used in the game.)<br>
-** deploy.jpg <br>
-** deploy_button_hl.png<br>
-** deploy_dir_button_vert.png<br>
-** deploy_play_button.png<br>
-** deploy_randomize_button.png<br>
-** discover.jpg<br>
-** explosion.png<br>
-** fdFile.png<br>
-** fdFolder.png<br>
-** FileDialog_Active.png<br>
-** FileDialog_Background.png<br>
-** FileDialog_Inactive.png<br>
-** FileDialog_Scroll.png<br>
-** FineDialog_ScrollSmall.png<br>
-** loader_empty.png<br>
-** loader_full.png<br>
-** main_page.jpg<br>
-** ship_deploy_horiz_1.png<br>
-** ship_deploy_horiz_2.png<br>
-** ship_deploy_horiz_3.png<br>
-** ship_deploy_horiz_4.png<br>
-** ship_deploy_horiz_5.png<br>
-** ship_deploy_vert_1.png<br>
-** ship_deploy_vert_2.png<br>
-** ship_deploy_vert_3.png<br>
-** ship_deploy_vert_4.png<br>
-** ship_deploy_vert_5.png<br>
-** splash.png<br>
-** SplashBack.png<br>
-** Swinburne.jpg<br> 
-** SwinGameAni.jpg<br>
-** SwinGameAni.png<br>
-
 - Panels<br>
-** FileDialog.txt (to load bitmaps for the panel.)
-
 - Sounds
-** error.wav<br>
-** hit.wav<br>
-** horrordrone.mp3<br>
-** lose.wav<br>
-** sink.wav<br>
-** SwinGameStart.ogg<br>
-** SwinGameStart.wav<br>
-** watershot.wav<br>
-** winner.wav<br>
