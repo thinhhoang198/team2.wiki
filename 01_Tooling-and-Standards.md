@@ -35,4 +35,4 @@ There are many kinds of coding standard, none of them are wrong or bad, the impo
 - Do not create formatted blocks of asterisks around comments.
 
 For a more in depth description of coding standards refer to reference.
-`[C# Coding Standards](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)`
+[C# Coding Standards](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
