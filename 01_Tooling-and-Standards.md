@@ -1,5 +1,6 @@
 ## Tooling
 
+![](https://files.slack.com/files-pri/T0NALN63X-F9UU4CLFQ/converter1.png)
 
 
 ## Standards
@@ -16,11 +17,6 @@ There are many kinds of coding standard, none of them are wrong or bad, the impo
 1. Naming conventions
 - Use Camel Case (aka medial capitals) for variables and arguments.
 - Use Upper Camel Case (aka Pascal Case) for class names. 
--  Borland-Inspired Style Guide Elements
-  - Field names should start with the letter ‘f’.
-  - Local variable names should start with the letter ‘l’.
-  - Parameter names should start with the letter ‘a’.
-  - Global variable names should start with the letter ‘g’.
 
 2. Layout conventions
 - Use default Editor settings
