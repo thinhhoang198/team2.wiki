@@ -109,9 +109,9 @@
 - godly<br>
 ** libSGSDK.dylib
 - mac<br>
-libSGSDK.dylib <br>
+** libSGSDK.dylib <br>
 - sdl13<br>
-libSGSDK.dylib <br>
+** libSGSDK.dylib <br>
 - win<br>
 ** jpeg.dll <br>
 ** libfreetype-6.dll <br>
