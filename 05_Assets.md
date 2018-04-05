@@ -105,6 +105,39 @@
 - README.md (file contains information about other files in a directory or achieve of the program.)<br>
 - run.sh (to run the program.)<br>
 
+- **lib** (a collection of precompiled routines that a program can use)
+- godly
+** libSGSDK.dylib
+- mac
+libSGSDK.dylib <br>
+- sdl13
+libSGSDK.dylib <br>
+- win
+** jpeg.dll <br>
+** libfreetype-6.dll <br>
+** libogg-0.dll <br>
+** libpng12-0.dll <br>
+** libpng13.dll<br>
+** libtiff-3.dll<br>
+** libvorbis-0.dll<br>
+** libvorbisfile-3.dll<br>
+** mikmod.dll<br>
+** ogg.dll<br>
+** SDL.dll<br>
+** SDL_gfx.dll<br>
+** SDL_image.dll<br>
+** SDL_mixer.dll<br>
+** SDL_net.dll<br>
+** SDL_ttf.dll<br>
+** SGSDK.dll<br>
+** smpeg.dll<br>
+** swingame.rc<br>
+** lib1.dll<br>
+- cygpath
+- SwinGame.dll
+- SwinGame.dll.mdb
+
+
 - **bin**
 
 - Debug (make a copy of the program that will be used for debug’s purpose)<br>
