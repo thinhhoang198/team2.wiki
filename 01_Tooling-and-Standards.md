@@ -1,8 +1,15 @@
 ## Tooling
 ![](https://imgur.com/2cG3mDY)
+
+VB.Net to C# converter is a tool that converts VB codes to C# codes and vice versa. The tool is able to convert a snippet, or an entire code solutions (if available). However, the tool doesn't directly convert the VB code file to C# code file. We have to manually copy the converted code to a pre-made C# file
+
 ![](https://imgur.com/pZYdA79)
+
+.NET Reflector is a premium converter that has the same function as VB.Net to C# converter. Moreover, .Net Reflector is able to convert a folder regardless of whether they are within a solution or not. The tool is also an extension for Visual Studio. The only downside is that it is not free.
+
 ![](https://imgur.com/nltqQSS)
 
+Telerik's online converter from http://converter.telerik.com/batch.aspx can convert a batch of .vb files and directly convert to .cs. However, if a file is unable to be converted, the website will return a .cs file containing a note on the error and no conversion is done, which could make conversion a little frustrating.
 
 ## Standards
 
