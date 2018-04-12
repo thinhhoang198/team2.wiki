@@ -1,8 +1,5 @@
 // A list to keep track of extensions and ideas and new features that could be added (not bugs
 to fix)
 
-// Do not work on these extensions/features at this stage
-yet
-
-// Every team member is responsible for doing this and adding
-to the list on wiki.
+1. Display a losing screen after you lose so that the player knows they have lost and dont thnk the game has crashed
+2. Allow for more letters to be input in the leaderboard
