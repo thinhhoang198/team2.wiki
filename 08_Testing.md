@@ -24,4 +24,4 @@
 - After the game are you able to input your name with your score for the leader-board
 - What happens when you finish a game and:
    A) Win?
-   B) Lose ?
+   B) Lose?
