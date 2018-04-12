@@ -3,5 +3,10 @@
 - Occupying ships: Real coordinate is offset by 3 squares  
 - No "Back" button, have to press Esc to exit.  
 
-## List of TODO, BUG, FIXME
-NONE HAS BEEN FOUND !!!!
+## Converted code:
+•	Compiler issues: System.AccessViolationException : ‘Attempted to read or write protected memory. This is often indication that other memory is corrupt.
+o	Due to freeing resource [Audio.FreeSiundEffecr(_StartSound);]
+o	App crashes due to this bug 
+o	Can run by commenting out the code on line 235 in GameResource.cs
+•	When the AI wins the program crashes and returns to the main screen
+•	When choosing ship coordinates the mouse click is offset by 3 squares
