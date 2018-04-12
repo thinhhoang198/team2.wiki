@@ -4,6 +4,7 @@
 - No "Back" button, have to press Esc to exit.  
 - When typing name for high score, it only allows user to type 3 characters
 - The code doesn't really apply the difficulty. No matter which option of difficulty mode the user chooses, it's still based on one kind of difficulty.
+- The shots board will keep increasing when the user hits the spot that has already been attacked.
 
 ## Converted code:
 - Compiler issues: System.AccessViolationException : ‘Attempted to read or write protected memory. This is often indication that other memory is corrupt.
